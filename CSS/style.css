@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+}
+
+.dark body {
+  background: #121212;
+  color: #eee;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #007bff;
+  color: #fff;
+  padding: 20px 40px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  text-align: center;
+  flex: 1;
+  font-weight: bold;
+}
+
+.themeBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 40px;
+  gap: 30px;
+}
+
+.saudacao {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: 'Verdana', sans-serif;
+  color: #007bff;
+}
+
+.row-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.left, .right {
+  flex: 1;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.dark .card {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.2s;
+  background: #fff;
+  color: #333;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button.primary {
+  background: #007bff;
+  color: #fff;
+}
+
+button.primary:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+button.secondary {
+  background: #28a745;
+  color: #fff;
+}
+
+button.secondary:hover {
+  background: #1e7e34;
+  transform: scale(1.05);
+}
+
+button.danger {
+  background: #dc3545;
+  color: #fff;
+}
+
+button.danger:hover {
+  background: #a71d2a;
+  transform: scale(1.05);
+}
+
+.result,
+.result-endereco {
+  margin-top: 10px;
+  font-size: 15px;
+  min-height: 22px;
+  color: #333;
+}
+
+.mensagem-erro {
+  color: #dc3545;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.row.actions-compact {
+  margin-top: 15px;
+}
+
+.row.actions-compact button {
+  margin-top: 10px;
+}
+
+.history-section {
+  display: flex;
+  justify-content: center;
+}
+
+#historyCard {
+  width: 90%;
+  padding: 35px 35px;
+  border-radius: 15px;
+}
+
+.history-list {
+  margin-top: 25px;
+  max-height: 300px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#btnLimparHistorico {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  transition: background 0.3s;
+}
+
+#btnLimparHistorico:hover {
+  background: #b52a35;
+}
+
+.history-item {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.history-item:hover {
+  background: #f1f1f1;
+}
+
+.dark .history-item:hover {
+  background: #333;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #f1f1f1;
+}
+
+.dark .footer {
+  background: #1e1e1e;
+}
+
+.dark .form-row input,
+.dark .form-row select,
+.dark .result,
+.dark .result-endereco,
+.dark .mensagem-erro {
+  color: #fff;
+  background: inherit;
+  border-color: #555;
+}
+
+.dark .form-row select {
+  color: #fff;
+}
+
+.dark select {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #ccc;
+}
+
+.dark select option {
+  background-color: #1e1e1e;
+  color: #fff;
+}

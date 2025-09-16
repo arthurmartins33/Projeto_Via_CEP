@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consulta de CEP</title>
+  <link rel="icon" type="image/x-icon" href="../icone/CEP_Logotipo.ico">
+  <link rel="stylesheet" href="../CSS/style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <h1>Consulta de CEP</h1>
+      <button id="btnTema" class="themeBtn">
+        <img src="../JAVASCRIPT/lua.png" alt="Lua" style="width:24px;height:24px;">
+      </button>
+    </header>
+
+    <main class="main">
+      <div class="saudacao" id="saudacao"></div>
+
+      <div class="row-top">
+        <section class="left">
+          <div class="card">
+            <h2>Pesquisar CEP</h2>
+            <div class="form-row">
+              <input id="cepInput" placeholder="00000-000" maxlength="9" />
+              <button id="btnCep" class="primary">Pesquisar</button>
+            </div>
+            <div class="mensagem-erro" id="cepMensagem"></div>
+            <div class="resultados-titulo" id="tituloResultadosCep" style="display:none;">Resultados:</div>
+            <div class="result" id="cepResultado"></div>
+            <div class="row actions-compact">
+              <button id="btnLimparCampos" class="danger">Limpar</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="right">
+          <div class="card">
+            <h2>Pesquisar Endereço</h2>
+            <div class="form-row">
+              <select id="ufSelect"></select>
+              <input id="cidadeInput" placeholder="Cidade" />
+              <input id="logradouroInput" placeholder="Logradouro" />
+              <button id="btnEndereco" class="secondary">Pesquisar</button>
+            </div>
+            <div class="mensagem-erro" id="endMensagem"></div>
+            <div class="resultados-titulo" id="tituloResultadosEnd" style="display:none;">Resultados:</div>
+            <div class="result-endereco" id="endResultado"></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="history-section">
+        <div class="card" id="historyCard">
+          <h2>Histórico</h2>
+          <small id="contadorHistorico">0 registros</small>
+          <div class="resultados-titulo" id="tituloResultadosHist" style="display:none;">Resultados:</div>
+          <div id="listaHistorico" class="history-list"></div>
+          <div class="row actions">
+            <button id="btnLimparHistorico" class="danger">Limpar Histórico</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <small>© 2025 Desenvolvido por Arthur Martins — 2º AMS</small>
+    </footer>
+  </div>
+
+  <script src="../JAVASCRIPT/app.js"></script>
+</body>
+</html>
